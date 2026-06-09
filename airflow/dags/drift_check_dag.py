@@ -22,7 +22,6 @@ REDIS_KEY_CURR = 'prediction_log'
 REPORT_PATH = '/opt/airflow/data/drift_report.html'
 
 def check_data_drift():
-    print("Connecting to Redis...")
     r = redis.Redis(host='redis', port=6379, db=0, decode_responses=True)
 
     # 1. Fetch reference data
@@ -30,9 +29,7 @@ def check_data_drift():
     if not raw_ref:
         raise ValueError(f"Reference data '{REDIS_KEY_REF}' not found in Redis.")
     
-    print("Loading reference data...")
     ref_df = pd.read_json(StringIO(raw_ref), orient='records')
-    print(f"Reference data shape: {ref_df.shape}")
 
     # 2. Fetch current data
     last_idx = int(r.get('prediction_log_last_idx') or 0)
@@ -44,10 +41,8 @@ def check_data_drift():
     
     raw_curr_list = r.lrange(REDIS_KEY_CURR, last_idx, total_records - 1)
     
-    print("Loading current data...")
     curr_data = [json.loads(item) for item in raw_curr_list]
     curr_df = pd.DataFrame(curr_data)
-    print(f"Current data shape: {curr_df.shape}")
 
     # 3. Clean up columns to only compare matching features
     cols_to_drop = ['probability_paid_back', 'probability_not_paid_back']
@@ -75,8 +70,6 @@ def check_data_drift():
         if curr_df_eval.empty:
             raise AirflowSkipException("No prediction records with 'ground_truth' found. Cannot compute Concept Drift. Skipping.")
 
-    print(f"Evaluating drift on {len(common_cols)} features: {common_cols}")
-
     column_mapping = ColumnMapping()
     column_mapping.task = 'classification'
     if 'target' in common_cols:
@@ -94,11 +87,9 @@ def check_data_drift():
     
     # 5. Save Report
     report.save_html(REPORT_PATH)
-    print(f"Drift report saved successfully to {REPORT_PATH}")
 
     # 6. Update the last processed index to only check new data next time
     r.set('prediction_log_last_idx', total_records)
-    print(f"Updated last processed index to {total_records}. Kept all items in '{REDIS_KEY_CURR}'.")
 
 with DAG(
     'drift_check_dag',
