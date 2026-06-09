@@ -1,0 +1,77 @@
+[2026-06-09T06:30:35.398+0000] {processor.py:161} INFO - Started process (PID=2665) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:30:35.400+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:30:35.432+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:30:35.402+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:30:42.438+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:30:42.501+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:30:42.500+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:30:42.552+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:30:42.552+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:30:42.587+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 7.222 seconds
+[2026-06-09T06:31:12.701+0000] {processor.py:161} INFO - Started process (PID=2727) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:31:12.705+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:31:12.708+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:12.707+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:31:24.519+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:31:24.560+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:24.560+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:31:24.616+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:24.612+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:31:24.667+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 11.983 seconds
+[2026-06-09T06:31:56.562+0000] {processor.py:161} INFO - Started process (PID=2785) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:31:56.568+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:31:56.569+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:56.568+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:32:23.742+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:32:23.856+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:23.855+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:32:23.890+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:23.890+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:32:23.924+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 27.549 seconds
+[2026-06-09T06:32:54.486+0000] {processor.py:161} INFO - Started process (PID=2852) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:32:54.487+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:32:54.489+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:54.488+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:33:00.856+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:33:00.879+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:00.879+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:33:00.898+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:00.898+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:33:00.929+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 6.478 seconds
+[2026-06-09T06:33:31.472+0000] {processor.py:161} INFO - Started process (PID=2898) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:33:31.473+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:33:31.474+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:31.474+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:33:35.993+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:33:36.042+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:36.041+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:33:36.083+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:36.082+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:33:36.105+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 4.643 seconds
+[2026-06-09T06:34:06.258+0000] {processor.py:161} INFO - Started process (PID=2950) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:34:06.260+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:34:06.262+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:06.261+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:34:11.001+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:34:11.076+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:11.075+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:34:11.103+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:11.103+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:34:11.171+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 4.934 seconds
+[2026-06-09T06:34:41.445+0000] {processor.py:161} INFO - Started process (PID=2996) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:34:41.449+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:34:41.451+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:41.450+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:34:47.670+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:34:47.714+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:47.713+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:34:47.738+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:47.738+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:34:47.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 6.365 seconds
+[2026-06-09T06:35:17.993+0000] {processor.py:161} INFO - Started process (PID=3053) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:35:17.996+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:35:17.999+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:17.998+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:35:22.512+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:35:22.533+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:22.533+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:35:22.551+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:22.550+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:35:22.579+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 4.598 seconds
+[2026-06-09T06:35:52.908+0000] {processor.py:161} INFO - Started process (PID=3106) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:35:52.910+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:35:52.911+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:52.911+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:35:57.688+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:35:57.713+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:57.712+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:35:57.746+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:57.746+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:35:57.775+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 4.882 seconds
+[2026-06-09T06:36:28.069+0000] {processor.py:161} INFO - Started process (PID=3165) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:36:28.070+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:36:28.071+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:28.071+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:36:31.987+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:36:32.012+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:32.011+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:36:32.030+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:32.029+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:36:32.092+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 4.034 seconds
+[2026-06-09T06:37:02.331+0000] {processor.py:161} INFO - Started process (PID=3226) to work on /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:37:02.332+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/drift_check_dag.py for tasks to queue
+[2026-06-09T06:37:02.333+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:37:02.333+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:37:05.905+0000] {processor.py:840} INFO - DAG(s) 'drift_check_dag' retrieved from /opt/airflow/dags/drift_check_dag.py
+[2026-06-09T06:37:05.922+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:37:05.922+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:37:05.941+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:37:05.941+0000] {dag.py:3954} INFO - Setting next_dagrun for drift_check_dag to 2026-06-04 00:00:00+00:00, run_after=2026-06-11 00:00:00+00:00
+[2026-06-09T06:37:05.979+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/drift_check_dag.py took 3.656 seconds

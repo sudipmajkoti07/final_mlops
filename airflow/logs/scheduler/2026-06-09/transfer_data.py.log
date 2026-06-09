@@ -1,0 +1,91 @@
+[2026-06-09T06:30:37.066+0000] {processor.py:161} INFO - Started process (PID=2675) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:30:37.067+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:30:37.068+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:30:37.067+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:30:37.447+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:30:37.532+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:30:37.532+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:30:37.580+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:30:37.579+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:30:37.665+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.605 seconds
+[2026-06-09T06:31:08.266+0000] {processor.py:161} INFO - Started process (PID=2715) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:31:08.273+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:31:08.309+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:08.298+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:31:09.003+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:31:09.083+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:09.082+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:31:09.129+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:09.129+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:31:09.147+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.984 seconds
+[2026-06-09T06:31:40.168+0000] {processor.py:161} INFO - Started process (PID=2761) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:31:40.170+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:31:40.171+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:40.171+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:31:41.681+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:31:41.737+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:41.736+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:31:41.872+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:31:41.872+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:31:42.494+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 2.352 seconds
+[2026-06-09T06:32:17.820+0000] {processor.py:161} INFO - Started process (PID=2801) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:32:17.905+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:32:17.922+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:17.921+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:32:20.177+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:32:21.067+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:21.067+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:32:21.280+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:21.280+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:32:21.635+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 3.831 seconds
+[2026-06-09T06:32:51.774+0000] {processor.py:161} INFO - Started process (PID=2839) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:32:51.777+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:32:51.778+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:51.778+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:32:52.255+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:32:52.298+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:52.298+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:32:52.333+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:32:52.333+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:32:52.394+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.632 seconds
+[2026-06-09T06:33:22.516+0000] {processor.py:161} INFO - Started process (PID=2885) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:33:22.517+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:33:22.518+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:22.518+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:33:23.042+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:33:23.097+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:23.090+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:33:23.144+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:23.143+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:33:23.209+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.716 seconds
+[2026-06-09T06:33:54.070+0000] {processor.py:161} INFO - Started process (PID=2938) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:33:54.072+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:33:54.073+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:54.072+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:33:54.397+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:33:54.423+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:54.422+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:33:54.446+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:33:54.445+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:33:54.476+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.413 seconds
+[2026-06-09T06:34:24.606+0000] {processor.py:161} INFO - Started process (PID=2983) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:34:24.658+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:34:24.659+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:24.659+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:34:25.033+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:34:25.062+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:25.061+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:34:25.084+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:25.084+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:34:25.118+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.519 seconds
+[2026-06-09T06:34:55.444+0000] {processor.py:161} INFO - Started process (PID=3029) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:34:55.449+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:34:55.453+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:55.451+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:34:55.777+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:34:55.803+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:55.802+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:34:55.824+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:34:55.823+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:34:55.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.435 seconds
+[2026-06-09T06:35:25.944+0000] {processor.py:161} INFO - Started process (PID=3081) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:35:25.948+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:35:25.951+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:25.950+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:35:26.338+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:35:26.383+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:26.383+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:35:26.413+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:26.412+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:35:26.442+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.519 seconds
+[2026-06-09T06:35:56.871+0000] {processor.py:161} INFO - Started process (PID=3127) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:35:56.884+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:35:56.891+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:56.890+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:35:57.297+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:35:57.324+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:57.324+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:35:57.348+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:35:57.348+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:35:57.374+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.511 seconds
+[2026-06-09T06:36:28.079+0000] {processor.py:161} INFO - Started process (PID=3168) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:36:28.080+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:36:28.081+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:28.081+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:36:28.358+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:36:28.396+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:28.396+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:36:28.465+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:28.464+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:36:28.518+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.447 seconds
+[2026-06-09T06:36:58.739+0000] {processor.py:161} INFO - Started process (PID=3212) to work on /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:36:58.749+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/transfer_data.py for tasks to queue
+[2026-06-09T06:36:58.760+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:58.754+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:36:59.167+0000] {processor.py:840} INFO - DAG(s) 'transfer_train_data_to_mariadb' retrieved from /opt/airflow/dags/transfer_data.py
+[2026-06-09T06:36:59.195+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:59.195+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T06:36:59.217+0000] {logging_mixin.py:188} INFO - [2026-06-09T06:36:59.217+0000] {dag.py:3954} INFO - Setting next_dagrun for transfer_train_data_to_mariadb to 2026-06-06 00:00:00+00:00, run_after=2026-06-13 00:00:00+00:00
+[2026-06-09T06:36:59.242+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/transfer_data.py took 0.552 seconds
