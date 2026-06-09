@@ -38,8 +38,8 @@ def check_data_drift():
     total_records = r.llen(REDIS_KEY_CURR)
     
     new_records_count = total_records - last_idx
-    if new_records_count <= 10:
-        raise AirflowSkipException(f"Not enough new prediction data. Found {new_records_count} new records, need more than 10. Skipping drift check.")
+    if new_records_count <= 0:
+        raise AirflowSkipException(f"Not enough new prediction data. Found {new_records_count} new records, need at least 1. Skipping drift check.")
     
     raw_curr_list = r.lrange(REDIS_KEY_CURR, last_idx, total_records - 1)
     
@@ -52,6 +52,12 @@ def check_data_drift():
     cols_to_drop = ['prediction', 'probability_paid_back', 'probability_not_paid_back']
     curr_df_clean = curr_df.drop(columns=[c for c in cols_to_drop if c in curr_df.columns])
     
+    # Standardize target column names before intersection
+    if 'loan_paid_back' in ref_df.columns:
+        ref_df.rename(columns={'loan_paid_back': 'target'}, inplace=True)
+    if 'ground_truth' in curr_df_clean.columns:
+        curr_df_clean.rename(columns={'ground_truth': 'target'}, inplace=True)
+        
     common_cols = list(set(ref_df.columns).intersection(set(curr_df_clean.columns)))
     
     if not common_cols:
@@ -60,13 +66,11 @@ def check_data_drift():
     ref_df_eval = ref_df[common_cols].copy()
     curr_df_eval = curr_df_clean[common_cols].copy()
 
-    if 'loan_paid_back' in common_cols:
-        ref_df_eval.rename(columns={'loan_paid_back': 'target'}, inplace=True)
-        curr_df_eval.rename(columns={'loan_paid_back': 'target'}, inplace=True)
+    if 'target' in common_cols:
         # Drop rows missing actual values so Concept Drift can be calculated
         curr_df_eval.dropna(subset=['target'], inplace=True)
         if curr_df_eval.empty:
-            raise AirflowSkipException("No prediction records with 'actual_status' found. Cannot compute Concept Drift. Skipping.")
+            raise AirflowSkipException("No prediction records with 'ground_truth' found. Cannot compute Concept Drift. Skipping.")
 
     print(f"Evaluating drift on {len(common_cols)} features: {common_cols}")
 

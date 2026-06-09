@@ -207,7 +207,7 @@ def predict(features: LoanFeatures):
     log_entry["probability_not_paid_back"] = round(prob_not_paid, 4)
     
     if features.actual_status is not None:
-        log_entry["loan_paid_back"] = features.actual_status
+        log_entry["ground_truth"] = features.actual_status
         
     try:
         redis_client.rpush("prediction_log", json.dumps(log_entry))

@@ -1,0 +1,18 @@
+[2026-06-09T07:30:29.574+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-09T07:30:29.656+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_check_dag.run_evidently_drift_check manual__2026-06-09T07:30:24.611584+00:00 [queued]>
+[2026-06-09T07:30:29.670+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_check_dag.run_evidently_drift_check manual__2026-06-09T07:30:24.611584+00:00 [queued]>
+[2026-06-09T07:30:29.670+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-06-09T07:30:29.688+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_evidently_drift_check> on 2026-06-09 07:30:24.611584+00:00
+[2026-06-09T07:30:29.702+0000] {standard_task_runner.py:63} INFO - Started process 7998 to run task
+[2026-06-09T07:30:29.710+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_check_dag', 'run_evidently_drift_check', 'manual__2026-06-09T07:30:24.611584+00:00', '--job-id', '38', '--raw', '--subdir', 'DAGS_FOLDER/drift_check_dag.py', '--cfg-path', '/tmp/tmplsx0_0u5']
+[2026-06-09T07:30:29.713+0000] {standard_task_runner.py:91} INFO - Job 38: Subtask run_evidently_drift_check
+[2026-06-09T07:30:29.815+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_check_dag.run_evidently_drift_check manual__2026-06-09T07:30:24.611584+00:00 [running]> on host b908eaffd07f
+[2026-06-09T07:30:29.984+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='drift_check_dag' AIRFLOW_CTX_TASK_ID='run_evidently_drift_check' AIRFLOW_CTX_EXECUTION_DATE='2026-06-09T07:30:24.611584+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-09T07:30:24.611584+00:00'
+[2026-06-09T07:30:29.985+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-09T07:30:30.029+0000] {logging_mixin.py:188} INFO - Connecting to Redis...
+[2026-06-09T07:30:38.021+0000] {logging_mixin.py:188} INFO - Loading reference data...
+[2026-06-09T07:31:16.877+0000] {logging_mixin.py:188} INFO - Reference data shape: (564914, 10)
+[2026-06-09T07:31:16.932+0000] {logging_mixin.py:188} INFO - Loading current data...
+[2026-06-09T07:31:16.936+0000] {logging_mixin.py:188} INFO - Current data shape: (15, 13)
+[2026-06-09T07:31:17.934+0000] {logging_mixin.py:188} INFO - Evaluating drift on 10 features: ['employment_status', 'loan_amount', 'marital_status', 'gender', 'credit_score', 'annual_income', 'target', 'loan_purpose', 'interest_rate', 'education_level']
+[2026-06-09T07:31:19.053+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.11/site-packages/numpy/lib/function_base.py:2897 RuntimeWarning: invalid value encountered in divide
