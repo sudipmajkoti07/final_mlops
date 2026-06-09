@@ -5,6 +5,7 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
+from typing import Optional
 from mlflow.tracking import MlflowClient
 from contextlib import asynccontextmanager
 import json
@@ -63,6 +64,14 @@ async def periodic_model_reload():
 # ─── Lifespan (startup / shutdown) ────────────────────────────────────────────
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    # Initialize Redis keys if they don't exist
+    try:
+        if not redis_client.exists("prediction_log_last_idx"):
+            redis_client.set("prediction_log_last_idx", 0)
+            print("[Redis] Initialized prediction_log_last_idx to 0")
+    except Exception as e:
+        print(f"[WARNING] Could not initialize Redis keys: {e}")
+
     try:
         load_latest_model()
     except Exception as e:
@@ -103,7 +112,7 @@ class LoanFeatures(BaseModel):
     loan_amount: float = Field(..., example=20000.0, description="Requested loan amount in USD")
     credit_score: int = Field(..., example=720, description="Credit score (300-850)")
     interest_rate: float = Field(..., example=8.5, description="Interest rate (%)")
-
+    actual_status: Optional[int] = Field(None, description="Actual status of the loan (1 or 0) for concept drift monitoring")
 
 class PredictionResponse(BaseModel):
     prediction: int
@@ -170,7 +179,8 @@ def predict(features: LoanFeatures):
         )
 
     # Build a single-row DataFrame matching training feature order
-    input_df = pd.DataFrame([features.model_dump()])
+    feature_dict = features.model_dump(exclude={"actual_status"})
+    input_df = pd.DataFrame([feature_dict])
 
     try:
         prediction  = int(model_state["model"].predict(input_df)[0])
@@ -191,10 +201,14 @@ def predict(features: LoanFeatures):
     )
 
     # Log to Redis
-    log_entry = features.model_dump()
+    log_entry = feature_dict.copy()
     log_entry["prediction"] = prediction
     log_entry["probability_paid_back"] = round(prob_paid, 4)
     log_entry["probability_not_paid_back"] = round(prob_not_paid, 4)
+    
+    if features.actual_status is not None:
+        log_entry["loan_paid_back"] = features.actual_status
+        
     try:
         redis_client.rpush("prediction_log", json.dumps(log_entry))
     except Exception as e:

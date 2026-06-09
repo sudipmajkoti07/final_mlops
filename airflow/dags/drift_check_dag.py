@@ -7,7 +7,7 @@ import redis
 import json
 from io import StringIO
 from evidently.report import Report
-from evidently.metric_preset import DataDriftPreset
+from evidently.metric_preset import DataDriftPreset, TargetDriftPreset
 
 default_args = {
     'owner': 'airflow',
@@ -57,13 +57,21 @@ def check_data_drift():
     if not common_cols:
         raise ValueError("No common columns found between reference and current data.")
         
-    ref_df_eval = ref_df[common_cols]
-    curr_df_eval = curr_df_clean[common_cols]
+    ref_df_eval = ref_df[common_cols].copy()
+    curr_df_eval = curr_df_clean[common_cols].copy()
+
+    if 'loan_paid_back' in common_cols:
+        ref_df_eval.rename(columns={'loan_paid_back': 'target'}, inplace=True)
+        curr_df_eval.rename(columns={'loan_paid_back': 'target'}, inplace=True)
+        # Drop rows missing actual values so Concept Drift can be calculated
+        curr_df_eval.dropna(subset=['target'], inplace=True)
+        if curr_df_eval.empty:
+            raise AirflowSkipException("No prediction records with 'actual_status' found. Cannot compute Concept Drift. Skipping.")
 
     print(f"Evaluating drift on {len(common_cols)} features: {common_cols}")
 
     # 4. Generate Drift Report
-    report = Report(metrics=[DataDriftPreset()])
+    report = Report(metrics=[DataDriftPreset(), TargetDriftPreset()])
     report.run(reference_data=ref_df_eval, current_data=curr_df_eval)
     
     # 5. Save Report

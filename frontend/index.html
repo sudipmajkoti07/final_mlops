@@ -80,6 +80,14 @@
                         </select>
                     </div>
 
+                    <div class="input-group">
+                        <label for="actual_status">Actual Loan Status (Ground Truth)</label>
+                        <select id="actual_status" required>
+                            <option value="1">Paid Back (1)</option>
+                            <option value="0">Defaulted (0)</option>
+                        </select>
+                    </div>
+
 
                     <!-- Numerical Features -->
                     <div class="input-group">
@@ -148,6 +156,7 @@
             submitBtn.disabled = true;
 
             // Collect data
+            const actualStatusVal = document.getElementById('actual_status').value;
             const data = {
                 gender: document.getElementById('gender').value,
                 marital_status: document.getElementById('marital_status').value,
@@ -157,7 +166,8 @@
                 annual_income: parseFloat(document.getElementById('annual_income').value),
                 loan_amount: parseFloat(document.getElementById('loan_amount').value),
                 credit_score: parseInt(document.getElementById('credit_score').value),
-                interest_rate: parseFloat(document.getElementById('interest_rate').value)
+                interest_rate: parseFloat(document.getElementById('interest_rate').value),
+                actual_status: actualStatusVal === "" ? null : parseInt(actualStatusVal)
             };
 
             try {
