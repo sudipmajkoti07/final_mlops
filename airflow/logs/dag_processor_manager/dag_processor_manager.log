@@ -24890,3 +24890,618 @@ File Path                             PID    Runtime      # DAGs    # Errors  La
 /opt/airflow/dags/preprocess_data.py                           1           0  0.90s           2026-06-09T07:46:18
 /opt/airflow/dags/transfer_data.py                             1           0  0.80s           2026-06-09T07:46:46
 ================================================================================
+[2026-06-09T07:47:17.889+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.44s           2026-06-09T07:47:03
+/opt/airflow/dags/train_model.py                               1           0  2.97s           2026-06-09T07:47:08
+/opt/airflow/dags/transfer_data.py                             1           0  0.91s           2026-06-09T07:47:17
+/opt/airflow/dags/preprocess_data.py                           1           0  0.66s           2026-06-09T07:46:49
+================================================================================
+[2026-06-09T07:47:48.311+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py   9523  1.05s             1           0  9.82s           2026-06-09T07:47:44
+/opt/airflow/dags/train_model.py                               1           0  5.65s           2026-06-09T07:47:44
+/opt/airflow/dags/transfer_data.py     9527  0.61s             1           0  0.91s           2026-06-09T07:47:17
+/opt/airflow/dags/preprocess_data.py                           1           0  0.78s           2026-06-09T07:47:20
+================================================================================
+[2026-06-09T07:48:19.005+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  9.17s           2026-06-09T07:47:56
+/opt/airflow/dags/train_model.py       9559  4.11s             1           0  5.65s           2026-06-09T07:47:44
+/opt/airflow/dags/preprocess_data.py                           1           0  1.73s           2026-06-09T07:47:52
+/opt/airflow/dags/transfer_data.py                             1           0  1.59s           2026-06-09T07:47:49
+================================================================================
+[2026-06-09T07:48:49.313+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/train_model.py                               1           0  6.28s           2026-06-09T07:48:21
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.25s           2026-06-09T07:48:30
+/opt/airflow/dags/transfer_data.py                             1           0  1.26s           2026-06-09T07:48:21
+/opt/airflow/dags/preprocess_data.py                           1           0  0.65s           2026-06-09T07:48:23
+================================================================================
+[2026-06-09T07:49:19.398+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.41s           2026-06-09T07:49:04
+/opt/airflow/dags/train_model.py                               1           0  1.80s           2026-06-09T07:48:53
+/opt/airflow/dags/preprocess_data.py                           1           0  0.59s           2026-06-09T07:48:54
+/opt/airflow/dags/transfer_data.py                             1           0  0.58s           2026-06-09T07:48:52
+================================================================================
+[2026-06-09T07:49:49.524+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.92s           2026-06-09T07:49:38
+/opt/airflow/dags/train_model.py                               1           0  3.46s           2026-06-09T07:49:26
+/opt/airflow/dags/preprocess_data.py                           1           0  1.22s           2026-06-09T07:49:25
+/opt/airflow/dags/transfer_data.py                             1           0  0.89s           2026-06-09T07:49:23
+================================================================================
+[2026-06-09T07:50:19.906+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.62s           2026-06-09T07:50:12
+/opt/airflow/dags/train_model.py                               1           0  2.47s           2026-06-09T07:49:59
+/opt/airflow/dags/preprocess_data.py                           1           0  0.99s           2026-06-09T07:49:57
+/opt/airflow/dags/transfer_data.py                             1           0  0.58s           2026-06-09T07:49:54
+================================================================================
+[2026-06-09T07:50:41.318+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-06-09T07:50:41.321+0000] {manager.py:740} INFO - There are 4 files in /opt/airflow/dags
+[2026-06-09T07:50:49.953+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.49s           2026-06-09T07:50:47
+/opt/airflow/dags/train_model.py                               1           0  2.23s           2026-06-09T07:50:32
+/opt/airflow/dags/transfer_data.py                             1           0  1.08s           2026-06-09T07:50:26
+/opt/airflow/dags/preprocess_data.py                           1           0  0.96s           2026-06-09T07:50:29
+================================================================================
+[2026-06-09T07:51:19.965+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py   9831  1.02s             1           0  4.49s           2026-06-09T07:50:47
+/opt/airflow/dags/train_model.py                               1           0  4.21s           2026-06-09T07:51:06
+/opt/airflow/dags/transfer_data.py                             1           0  2.74s           2026-06-09T07:50:59
+/opt/airflow/dags/preprocess_data.py                           1           0  1.27s           2026-06-09T07:51:00
+================================================================================
+[2026-06-09T07:51:50.185+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/train_model.py                               1           0  4.12s           2026-06-09T07:51:41
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.76s           2026-06-09T07:51:22
+/opt/airflow/dags/preprocess_data.py                           1           0  1.13s           2026-06-09T07:51:31
+/opt/airflow/dags/transfer_data.py                             1           0  0.91s           2026-06-09T07:51:30
+================================================================================
+[2026-06-09T07:52:20.979+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.93s           2026-06-09T07:51:57
+/opt/airflow/dags/train_model.py                               1           0  2.70s           2026-06-09T07:52:14
+/opt/airflow/dags/transfer_data.py                             1           0  1.09s           2026-06-09T07:52:01
+/opt/airflow/dags/preprocess_data.py                           1           0  0.82s           2026-06-09T07:52:03
+================================================================================
+[2026-06-09T07:52:51.018+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  5.49s           2026-06-09T07:52:32
+/opt/airflow/dags/train_model.py                               1           0  3.11s           2026-06-09T07:52:48
+/opt/airflow/dags/preprocess_data.py                           1           0  1.06s           2026-06-09T07:52:34
+/opt/airflow/dags/transfer_data.py                             1           0  0.70s           2026-06-09T07:52:32
+================================================================================
+[2026-06-09T07:53:21.606+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.23s           2026-06-09T07:53:07
+/opt/airflow/dags/train_model.py                               1           0  2.37s           2026-06-09T07:53:20
+/opt/airflow/dags/transfer_data.py                             1           0  1.11s           2026-06-09T07:53:04
+/opt/airflow/dags/preprocess_data.py                           1           0  0.65s           2026-06-09T07:53:05
+================================================================================
+[2026-06-09T07:53:52.032+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.27s           2026-06-09T07:53:41
+/opt/airflow/dags/train_model.py      10048  1.03s             1           0  2.37s           2026-06-09T07:53:20
+/opt/airflow/dags/preprocess_data.py                           1           0  0.97s           2026-06-09T07:53:37
+/opt/airflow/dags/transfer_data.py                             1           0  0.83s           2026-06-09T07:53:35
+================================================================================
+[2026-06-09T07:54:22.085+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.68s           2026-06-09T07:54:16
+/opt/airflow/dags/train_model.py                               1           0  2.63s           2026-06-09T07:53:53
+/opt/airflow/dags/preprocess_data.py                           1           0  1.05s           2026-06-09T07:54:08
+/opt/airflow/dags/transfer_data.py                             1           0  0.70s           2026-06-09T07:54:06
+================================================================================
+[2026-06-09T07:54:52.177+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.01s           2026-06-09T07:54:50
+/opt/airflow/dags/train_model.py                               1           0  2.57s           2026-06-09T07:54:26
+/opt/airflow/dags/preprocess_data.py                           1           0  0.98s           2026-06-09T07:54:39
+/opt/airflow/dags/transfer_data.py                             1           0  0.76s           2026-06-09T07:54:37
+================================================================================
+[2026-06-09T07:55:22.190+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py  10184  1.43s             1           0  4.01s           2026-06-09T07:54:50
+/opt/airflow/dags/train_model.py                               1           0  2.30s           2026-06-09T07:54:59
+/opt/airflow/dags/preprocess_data.py                           1           0  0.78s           2026-06-09T07:55:11
+/opt/airflow/dags/transfer_data.py                             1           0  0.65s           2026-06-09T07:55:08
+================================================================================
+[2026-06-09T07:55:41.485+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-06-09T07:55:41.488+0000] {manager.py:740} INFO - There are 4 files in /opt/airflow/dags
+[2026-06-09T07:55:52.892+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.80s           2026-06-09T07:55:25
+/opt/airflow/dags/train_model.py                               1           0  2.30s           2026-06-09T07:55:31
+/opt/airflow/dags/transfer_data.py                             1           0  1.70s           2026-06-09T07:55:40
+/opt/airflow/dags/preprocess_data.py                           1           0  1.15s           2026-06-09T07:55:42
+================================================================================
+[2026-06-09T07:56:22.971+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  16.96s          2026-06-09T07:56:12
+/opt/airflow/dags/train_model.py                               1           0  8.49s           2026-06-09T07:56:10
+/opt/airflow/dags/preprocess_data.py                           1           0  0.88s           2026-06-09T07:56:13
+/opt/airflow/dags/transfer_data.py                             1           0  0.87s           2026-06-09T07:56:11
+================================================================================
+[2026-06-09T07:56:53.551+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.88s           2026-06-09T07:56:48
+/opt/airflow/dags/train_model.py                               1           0  2.91s           2026-06-09T07:56:44
+/opt/airflow/dags/transfer_data.py                             1           0  1.24s           2026-06-09T07:56:43
+/opt/airflow/dags/preprocess_data.py                           1           0  0.86s           2026-06-09T07:56:45
+================================================================================
+[2026-06-09T07:57:23.738+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.51s           2026-06-09T07:57:22
+/opt/airflow/dags/train_model.py                               1           0  2.43s           2026-06-09T07:57:17
+/opt/airflow/dags/transfer_data.py                             1           0  1.20s           2026-06-09T07:57:15
+/opt/airflow/dags/preprocess_data.py                           1           0  0.72s           2026-06-09T07:57:16
+================================================================================
+[2026-06-09T07:57:54.529+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py  10419  1.52s             1           0  3.51s           2026-06-09T07:57:22
+/opt/airflow/dags/train_model.py                               1           0  2.54s           2026-06-09T07:57:50
+/opt/airflow/dags/preprocess_data.py                           1           0  0.93s           2026-06-09T07:57:47
+/opt/airflow/dags/transfer_data.py                             1           0  0.91s           2026-06-09T07:57:46
+================================================================================
+[2026-06-09T07:58:24.938+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.90s           2026-06-09T07:57:56
+/opt/airflow/dags/train_model.py                               1           0  2.64s           2026-06-09T07:58:23
+/opt/airflow/dags/transfer_data.py                             1           0  0.99s           2026-06-09T07:58:18
+/opt/airflow/dags/preprocess_data.py                           1           0  0.76s           2026-06-09T07:58:18
+================================================================================
+[2026-06-09T07:58:55.031+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.75s           2026-06-09T07:58:30
+/opt/airflow/dags/train_model.py      10509  1.76s             1           0  2.64s           2026-06-09T07:58:23
+/opt/airflow/dags/preprocess_data.py                           1           0  0.77s           2026-06-09T07:58:49
+/opt/airflow/dags/transfer_data.py                             1           0  0.63s           2026-06-09T07:58:49
+================================================================================
+[2026-06-09T07:59:25.628+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.47s           2026-06-09T07:59:04
+/opt/airflow/dags/train_model.py      10562  0.01s             1           0  1.80s           2026-06-09T07:58:55
+/opt/airflow/dags/transfer_data.py                             1           0  0.73s           2026-06-09T07:59:20
+/opt/airflow/dags/preprocess_data.py                           1           0  0.68s           2026-06-09T07:59:20
+================================================================================
+[2026-06-09T07:59:55.887+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.86s           2026-06-09T07:59:38
+/opt/airflow/dags/train_model.py                               1           0  2.65s           2026-06-09T07:59:28
+/opt/airflow/dags/transfer_data.py                             1           0  0.79s           2026-06-09T07:59:51
+/opt/airflow/dags/preprocess_data.py                           1           0  0.79s           2026-06-09T07:59:51
+================================================================================
+[2026-06-09T08:00:26.781+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.81s           2026-06-09T08:00:12
+/opt/airflow/dags/train_model.py                               1           0  1.89s           2026-06-09T08:00:00
+/opt/airflow/dags/preprocess_data.py                           1           0  0.67s           2026-06-09T08:00:22
+/opt/airflow/dags/transfer_data.py                             1           0  0.64s           2026-06-09T08:00:22
+================================================================================
+[2026-06-09T08:00:41.574+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-06-09T08:00:41.576+0000] {manager.py:740} INFO - There are 4 files in /opt/airflow/dags
+[2026-06-09T08:00:56.894+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.38s           2026-06-09T08:00:46
+/opt/airflow/dags/train_model.py                               1           0  1.57s           2026-06-09T08:00:32
+/opt/airflow/dags/preprocess_data.py                           1           0  0.71s           2026-06-09T08:00:53
+/opt/airflow/dags/transfer_data.py                             1           0  0.68s           2026-06-09T08:00:53
+================================================================================
+[2026-06-09T08:01:27.709+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.47s           2026-06-09T08:01:21
+/opt/airflow/dags/train_model.py                               1           0  2.20s           2026-06-09T08:01:05
+/opt/airflow/dags/transfer_data.py                             1           0  0.88s           2026-06-09T08:01:24
+/opt/airflow/dags/preprocess_data.py                           1           0  0.82s           2026-06-09T08:01:24
+================================================================================
+[2026-06-09T08:01:58.043+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.14s           2026-06-09T08:01:56
+/opt/airflow/dags/train_model.py                               1           0  2.07s           2026-06-09T08:01:38
+/opt/airflow/dags/preprocess_data.py                           1           0  1.32s           2026-06-09T08:01:56
+/opt/airflow/dags/transfer_data.py                             1           0  0.80s           2026-06-09T08:01:56
+================================================================================
+[2026-06-09T08:02:28.285+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py  10837  1.42s             1           0  4.14s           2026-06-09T08:01:56
+/opt/airflow/dags/train_model.py                               1           0  2.50s           2026-06-09T08:02:11
+/opt/airflow/dags/preprocess_data.py                           1           0  0.61s           2026-06-09T08:02:26
+/opt/airflow/dags/transfer_data.py                             1           0  0.58s           2026-06-09T08:02:27
+================================================================================
+[2026-06-09T08:02:58.525+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py  10877  1.65s             1           0  3.87s           2026-06-09T08:02:30
+/opt/airflow/dags/train_model.py                               1           0  2.20s           2026-06-09T08:02:43
+/opt/airflow/dags/preprocess_data.py                           1           0  0.81s           2026-06-09T08:02:57
+/opt/airflow/dags/transfer_data.py                             1           0  0.55s           2026-06-09T08:02:58
+================================================================================
+[2026-06-09T08:03:28.531+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.49s           2026-06-09T08:03:00
+/opt/airflow/dags/train_model.py                               1           0  2.76s           2026-06-09T08:03:17
+/opt/airflow/dags/preprocess_data.py  10924  0.52s             1           0  0.81s           2026-06-09T08:02:57
+/opt/airflow/dags/transfer_data.py    10928  0.01s             1           0  0.55s           2026-06-09T08:02:58
+================================================================================
+[2026-06-09T08:03:58.767+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.73s           2026-06-09T08:03:34
+/opt/airflow/dags/train_model.py                               1           0  1.87s           2026-06-09T08:03:49
+/opt/airflow/dags/transfer_data.py                             1           0  0.96s           2026-06-09T08:03:29
+/opt/airflow/dags/preprocess_data.py                           1           0  0.93s           2026-06-09T08:03:28
+================================================================================
+[2026-06-09T08:04:29.279+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.93s           2026-06-09T08:04:09
+/opt/airflow/dags/train_model.py                               1           0  2.60s           2026-06-09T08:04:22
+/opt/airflow/dags/preprocess_data.py                           1           0  0.96s           2026-06-09T08:04:00
+/opt/airflow/dags/transfer_data.py                             1           0  0.85s           2026-06-09T08:04:00
+================================================================================
+[2026-06-09T08:04:59.478+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.52s           2026-06-09T08:04:44
+/opt/airflow/dags/train_model.py                               1           0  1.72s           2026-06-09T08:04:54
+/opt/airflow/dags/preprocess_data.py                           1           0  0.74s           2026-06-09T08:04:32
+/opt/airflow/dags/transfer_data.py                             1           0  0.65s           2026-06-09T08:04:32
+================================================================================
+[2026-06-09T08:05:30.151+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.43s           2026-06-09T08:05:18
+/opt/airflow/dags/train_model.py                               1           0  2.13s           2026-06-09T08:05:27
+/opt/airflow/dags/preprocess_data.py                           1           0  1.06s           2026-06-09T08:05:03
+/opt/airflow/dags/transfer_data.py                             1           0  0.95s           2026-06-09T08:05:03
+================================================================================
+[2026-06-09T08:05:41.954+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-06-09T08:05:41.956+0000] {manager.py:740} INFO - There are 4 files in /opt/airflow/dags
+[2026-06-09T08:06:00.317+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.68s           2026-06-09T08:05:51
+/opt/airflow/dags/train_model.py                               1           0  3.09s           2026-06-09T08:06:00
+/opt/airflow/dags/preprocess_data.py                           1           0  0.61s           2026-06-09T08:05:34
+/opt/airflow/dags/transfer_data.py                             1           0  0.58s           2026-06-09T08:05:34
+================================================================================
+[2026-06-09T08:06:31.071+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.10s           2026-06-09T08:06:24
+/opt/airflow/dags/train_model.py      11203  0.01s             1           0  3.09s           2026-06-09T08:06:00
+/opt/airflow/dags/transfer_data.py                             1           0  0.70s           2026-06-09T08:06:05
+/opt/airflow/dags/preprocess_data.py                           1           0  0.70s           2026-06-09T08:06:05
+================================================================================
+[2026-06-09T08:07:01.308+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.16s           2026-06-09T08:06:58
+/opt/airflow/dags/train_model.py                               1           0  2.18s           2026-06-09T08:06:33
+/opt/airflow/dags/preprocess_data.py                           1           0  0.70s           2026-06-09T08:06:36
+/opt/airflow/dags/transfer_data.py                             1           0  0.63s           2026-06-09T08:06:36
+================================================================================
+[2026-06-09T08:07:31.667+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py  11293  3.05s             1           0  3.16s           2026-06-09T08:06:58
+/opt/airflow/dags/train_model.py                               1           0  1.72s           2026-06-09T08:07:05
+/opt/airflow/dags/preprocess_data.py                           1           0  0.56s           2026-06-09T08:07:07
+/opt/airflow/dags/transfer_data.py                             1           0  0.55s           2026-06-09T08:07:07
+================================================================================
+[2026-06-09T08:08:01.718+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.96s           2026-06-09T08:07:32
+/opt/airflow/dags/train_model.py                               1           0  1.92s           2026-06-09T08:07:37
+/opt/airflow/dags/preprocess_data.py                           1           0  0.60s           2026-06-09T08:07:38
+/opt/airflow/dags/transfer_data.py                             1           0  0.53s           2026-06-09T08:07:38
+================================================================================
+[2026-06-09T08:08:32.239+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.06s           2026-06-09T08:08:05
+/opt/airflow/dags/train_model.py                               1           0  1.95s           2026-06-09T08:08:09
+/opt/airflow/dags/transfer_data.py                             1           0  0.63s           2026-06-09T08:08:08
+/opt/airflow/dags/preprocess_data.py                           1           0  0.54s           2026-06-09T08:08:09
+================================================================================
+[2026-06-09T08:09:02.512+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.95s           2026-06-09T08:08:40
+/opt/airflow/dags/train_model.py                               1           0  2.40s           2026-06-09T08:08:42
+/opt/airflow/dags/transfer_data.py                             1           0  0.58s           2026-06-09T08:08:40
+/opt/airflow/dags/preprocess_data.py                           1           0  0.54s           2026-06-09T08:08:39
+================================================================================
+[2026-06-09T08:09:32.725+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  6.83s           2026-06-09T08:09:17
+/opt/airflow/dags/train_model.py                               1           0  3.03s           2026-06-09T08:09:16
+/opt/airflow/dags/transfer_data.py                             1           0  2.05s           2026-06-09T08:09:13
+/opt/airflow/dags/preprocess_data.py                           1           0  1.21s           2026-06-09T08:09:11
+================================================================================
+[2026-06-09T08:10:03.049+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.16s           2026-06-09T08:09:52
+/opt/airflow/dags/train_model.py                               1           0  2.41s           2026-06-09T08:09:48
+/opt/airflow/dags/transfer_data.py                             1           0  0.86s           2026-06-09T08:09:44
+/opt/airflow/dags/preprocess_data.py                           1           0  0.72s           2026-06-09T08:09:42
+================================================================================
+[2026-06-09T08:10:33.509+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.08s           2026-06-09T08:10:26
+/opt/airflow/dags/train_model.py                               1           0  2.22s           2026-06-09T08:10:21
+/opt/airflow/dags/transfer_data.py                             1           0  0.86s           2026-06-09T08:10:16
+/opt/airflow/dags/preprocess_data.py                           1           0  0.54s           2026-06-09T08:10:13
+================================================================================
+[2026-06-09T08:10:42.572+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-06-09T08:10:42.574+0000] {manager.py:740} INFO - There are 4 files in /opt/airflow/dags
+[2026-06-09T08:11:04.249+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.68s           2026-06-09T08:11:00
+/opt/airflow/dags/train_model.py                               1           0  2.26s           2026-06-09T08:10:53
+/opt/airflow/dags/preprocess_data.py                           1           0  0.82s           2026-06-09T08:10:44
+/opt/airflow/dags/transfer_data.py                             1           0  0.78s           2026-06-09T08:10:47
+================================================================================
+[2026-06-09T08:11:34.405+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py  11672  3.56s             1           0  3.68s           2026-06-09T08:11:00
+/opt/airflow/dags/train_model.py                               1           0  1.98s           2026-06-09T08:11:26
+/opt/airflow/dags/preprocess_data.py                           1           0  0.78s           2026-06-09T08:11:15
+/opt/airflow/dags/transfer_data.py                             1           0  0.64s           2026-06-09T08:11:18
+================================================================================
+[2026-06-09T08:12:04.984+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py  11723  0.01s             1           0  3.57s           2026-06-09T08:11:34
+/opt/airflow/dags/train_model.py                               1           0  2.02s           2026-06-09T08:11:58
+/opt/airflow/dags/preprocess_data.py                           1           0  0.65s           2026-06-09T08:11:46
+/opt/airflow/dags/transfer_data.py                             1           0  0.57s           2026-06-09T08:11:48
+================================================================================
+[2026-06-09T08:12:35.454+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.15s           2026-06-09T08:12:08
+/opt/airflow/dags/train_model.py                               1           0  1.89s           2026-06-09T08:12:31
+/opt/airflow/dags/preprocess_data.py                           1           0  0.95s           2026-06-09T08:12:17
+/opt/airflow/dags/transfer_data.py                             1           0  0.79s           2026-06-09T08:12:20
+================================================================================
+[2026-06-09T08:13:06.362+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  3.66s           2026-06-09T08:12:42
+/opt/airflow/dags/train_model.py                               1           0  1.88s           2026-06-09T08:13:03
+/opt/airflow/dags/transfer_data.py                             1           0  0.64s           2026-06-09T08:12:50
+/opt/airflow/dags/preprocess_data.py                           1           0  0.61s           2026-06-09T08:12:48
+================================================================================
+[2026-06-09T08:13:36.402+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.16s           2026-06-09T08:13:16
+/opt/airflow/dags/train_model.py      11863  2.05s             1           0  1.88s           2026-06-09T08:13:03
+/opt/airflow/dags/transfer_data.py                             1           0  1.04s           2026-06-09T08:13:22
+/opt/airflow/dags/preprocess_data.py                           1           0  0.85s           2026-06-09T08:13:19
+================================================================================
+[2026-06-09T08:14:06.699+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.25s           2026-06-09T08:13:50
+/opt/airflow/dags/train_model.py                               1           0  2.70s           2026-06-09T08:13:37
+/opt/airflow/dags/preprocess_data.py                           1           0  0.77s           2026-06-09T08:13:50
+/opt/airflow/dags/transfer_data.py                             1           0  0.67s           2026-06-09T08:13:53
+================================================================================
+[2026-06-09T08:14:36.796+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                             PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/drift_check_dag.py                           1           0  4.25s           2026-06-09T08:14:25
+/opt/airflow/dags/train_model.py                               1           0  2.89s           2026-06-09T08:14:10
+/opt/airflow/dags/preprocess_data.py                           1           0  0.86s           2026-06-09T08:14:21
+/opt/airflow/dags/transfer_data.py                             1           0  0.80s           2026-06-09T08:14:25
+================================================================================

@@ -50,12 +50,14 @@ def check_data_drift():
     print(f"Current data shape: {curr_df.shape}")
 
     # 3. Clean up columns to only compare matching features
-    cols_to_drop = ['prediction', 'probability_paid_back', 'probability_not_paid_back']
+    cols_to_drop = ['probability_paid_back', 'probability_not_paid_back']
     curr_df_clean = curr_df.drop(columns=[c for c in cols_to_drop if c in curr_df.columns])
     
     # Standardize target column names before intersection
     if 'loan_paid_back' in ref_df.columns:
         ref_df.rename(columns={'loan_paid_back': 'target'}, inplace=True)
+        # Use historical actuals as reference predictions to check Prediction Drift
+        ref_df['prediction'] = ref_df['target']
     if 'ground_truth' in curr_df_clean.columns:
         curr_df_clean.rename(columns={'ground_truth': 'target'}, inplace=True)
         
@@ -76,9 +78,13 @@ def check_data_drift():
     print(f"Evaluating drift on {len(common_cols)} features: {common_cols}")
 
     column_mapping = ColumnMapping()
+    column_mapping.task = 'classification'
     if 'target' in common_cols:
         column_mapping.target = 'target'
         features = [c for c in common_cols if c != 'target']
+        if 'prediction' in common_cols:
+            column_mapping.prediction = 'prediction'
+            features = [c for c in features if c != 'prediction']
         column_mapping.numerical_features = ref_df_eval[features].select_dtypes(include=['number']).columns.tolist()
         column_mapping.categorical_features = ref_df_eval[features].select_dtypes(exclude=['number']).columns.tolist()
 

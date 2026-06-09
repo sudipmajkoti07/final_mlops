@@ -1020,3 +1020,374 @@
 [2026-06-09T07:46:49.236+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:46:49.235+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2026-06-09T07:46:49.252+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:46:49.252+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
 [2026-06-09T07:46:49.300+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.554 seconds
+[2026-06-09T07:47:19.685+0000] {processor.py:161} INFO - Started process (PID=9484) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:47:19.694+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:47:19.695+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:47:19.695+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:47:20.278+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:47:20.339+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:47:20.339+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:47:20.361+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:47:20.361+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:47:20.403+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.728 seconds
+[2026-06-09T07:47:50.964+0000] {processor.py:161} INFO - Started process (PID=9537) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:47:50.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:47:50.982+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:47:50.980+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:47:52.261+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:47:52.332+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:47:52.331+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:47:52.371+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:47:52.371+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:47:52.480+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 1.537 seconds
+[2026-06-09T07:48:23.247+0000] {processor.py:161} INFO - Started process (PID=9575) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:48:23.249+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:48:23.251+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:48:23.251+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:48:23.687+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:48:23.736+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:48:23.735+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:48:23.752+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:48:23.752+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:48:23.800+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.574 seconds
+[2026-06-09T07:48:54.071+0000] {processor.py:161} INFO - Started process (PID=9621) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:48:54.074+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:48:54.078+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:48:54.076+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:48:54.504+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:48:54.544+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:48:54.543+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:48:54.561+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:48:54.560+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:48:54.597+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.535 seconds
+[2026-06-09T07:49:24.767+0000] {processor.py:161} INFO - Started process (PID=9667) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:49:24.770+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:49:24.776+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:49:24.773+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:49:25.622+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:49:25.666+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:49:25.665+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:49:25.682+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:49:25.682+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:49:25.898+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 1.155 seconds
+[2026-06-09T07:49:56.153+0000] {processor.py:161} INFO - Started process (PID=9709) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:49:56.168+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:49:56.170+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:49:56.169+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:49:56.948+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:49:56.992+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:49:56.992+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:49:57.014+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:49:57.013+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:49:57.064+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.926 seconds
+[2026-06-09T07:50:28.116+0000] {processor.py:161} INFO - Started process (PID=9756) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:50:28.117+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:50:28.117+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:50:28.117+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:50:28.899+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:50:28.923+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:50:28.922+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:50:28.936+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:50:28.936+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:50:28.973+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.884 seconds
+[2026-06-09T07:50:59.140+0000] {processor.py:161} INFO - Started process (PID=9803) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:50:59.142+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:50:59.144+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:50:59.143+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:50:59.908+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:51:00.035+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:51:00.031+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:51:00.080+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:51:00.080+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:51:00.227+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 1.107 seconds
+[2026-06-09T07:51:30.820+0000] {processor.py:161} INFO - Started process (PID=9854) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:51:30.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:51:30.825+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:51:30.825+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:51:31.777+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:51:31.812+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:51:31.812+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:51:31.830+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:51:31.830+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:51:31.862+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 1.064 seconds
+[2026-06-09T07:52:02.525+0000] {processor.py:161} INFO - Started process (PID=9899) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:52:02.528+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:52:02.529+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:52:02.529+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:52:03.170+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:52:03.210+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:52:03.210+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:52:03.242+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:52:03.242+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:52:03.276+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.760 seconds
+[2026-06-09T07:52:33.800+0000] {processor.py:161} INFO - Started process (PID=9945) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:52:33.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:52:33.805+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:52:33.804+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:52:34.675+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:52:34.717+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:52:34.716+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:52:34.736+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:52:34.736+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:52:34.776+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.991 seconds
+[2026-06-09T07:53:05.335+0000] {processor.py:161} INFO - Started process (PID=9988) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:53:05.337+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:53:05.339+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:53:05.339+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:53:05.804+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:53:05.836+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:53:05.836+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:53:05.856+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:53:05.855+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:53:05.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.579 seconds
+[2026-06-09T07:53:36.104+0000] {processor.py:161} INFO - Started process (PID=10024) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:53:36.106+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:53:36.108+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:53:36.108+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:53:36.884+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:53:36.924+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:53:36.924+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:53:36.940+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:53:36.939+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:53:36.970+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.885 seconds
+[2026-06-09T07:54:07.526+0000] {processor.py:161} INFO - Started process (PID=10078) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:54:07.528+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:54:07.533+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:54:07.529+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:54:08.320+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:54:08.353+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:54:08.352+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:54:08.364+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:54:08.363+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:54:08.421+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.912 seconds
+[2026-06-09T07:54:38.978+0000] {processor.py:161} INFO - Started process (PID=10124) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:54:38.981+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:54:38.985+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:54:38.983+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:54:39.766+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:54:39.789+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:54:39.788+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:54:39.799+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:54:39.798+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:54:39.855+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.897 seconds
+[2026-06-09T07:55:10.395+0000] {processor.py:161} INFO - Started process (PID=10171) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:55:10.398+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:55:10.401+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:55:10.400+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:55:10.971+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:55:11.008+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:55:11.007+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:55:11.025+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:55:11.025+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:55:11.068+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.697 seconds
+[2026-06-09T07:55:41.168+0000] {processor.py:161} INFO - Started process (PID=10224) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:55:41.171+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:55:41.173+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:55:41.172+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:55:42.076+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:55:42.124+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:55:42.121+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:55:42.157+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:55:42.156+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:55:42.219+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 1.065 seconds
+[2026-06-09T07:56:12.866+0000] {processor.py:161} INFO - Started process (PID=10271) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:56:12.868+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:56:12.870+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:56:12.870+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:56:13.542+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:56:13.579+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:56:13.579+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:56:13.589+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:56:13.589+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:56:13.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.799 seconds
+[2026-06-09T07:56:44.503+0000] {processor.py:161} INFO - Started process (PID=10318) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:56:44.506+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:56:44.511+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:56:44.507+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:56:45.092+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:56:45.170+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:56:45.167+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:56:45.192+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:56:45.191+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:56:45.225+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.749 seconds
+[2026-06-09T07:57:16.184+0000] {processor.py:161} INFO - Started process (PID=10365) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:57:16.189+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:57:16.193+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:57:16.193+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:57:16.745+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:57:16.777+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:57:16.777+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:57:16.787+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:57:16.787+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:57:16.823+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.666 seconds
+[2026-06-09T07:57:47.066+0000] {processor.py:161} INFO - Started process (PID=10403) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:57:47.067+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:57:47.069+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:57:47.068+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:57:47.743+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:57:47.783+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:57:47.782+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:57:47.802+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:57:47.801+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:57:47.839+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.785 seconds
+[2026-06-09T07:58:18.145+0000] {processor.py:161} INFO - Started process (PID=10449) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:58:18.147+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:58:18.148+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:58:18.147+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:58:18.741+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:58:18.784+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:58:18.783+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:58:18.804+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:58:18.803+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:58:18.845+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.712 seconds
+[2026-06-09T07:58:49.061+0000] {processor.py:161} INFO - Started process (PID=10501) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:58:49.071+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:58:49.087+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:58:49.087+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:58:49.691+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:58:49.712+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:58:49.712+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:58:49.723+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:58:49.722+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:58:49.753+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.699 seconds
+[2026-06-09T07:59:20.113+0000] {processor.py:161} INFO - Started process (PID=10547) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:59:20.114+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:59:20.118+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:59:20.117+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:59:20.643+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:59:20.664+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:59:20.664+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:59:20.676+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:59:20.676+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:59:20.704+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.616 seconds
+[2026-06-09T07:59:51.098+0000] {processor.py:161} INFO - Started process (PID=10597) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:59:51.100+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T07:59:51.101+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:59:51.101+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:59:51.700+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T07:59:51.739+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:59:51.738+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T07:59:51.749+0000] {logging_mixin.py:188} INFO - [2026-06-09T07:59:51.749+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T07:59:51.795+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.713 seconds
+[2026-06-09T08:00:22.157+0000] {processor.py:161} INFO - Started process (PID=10643) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:00:22.166+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:00:22.171+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:00:22.170+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:00:22.649+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:00:22.676+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:00:22.675+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:00:22.686+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:00:22.685+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:00:22.715+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.605 seconds
+[2026-06-09T08:00:53.092+0000] {processor.py:161} INFO - Started process (PID=10690) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:00:53.095+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:00:53.097+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:00:53.096+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:00:53.588+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:00:53.608+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:00:53.607+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:00:53.624+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:00:53.623+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:00:53.718+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.645 seconds
+[2026-06-09T08:01:23.966+0000] {processor.py:161} INFO - Started process (PID=10743) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:01:23.970+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:01:23.980+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:01:23.977+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:01:24.513+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:01:24.560+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:01:24.559+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:01:24.571+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:01:24.571+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:01:24.608+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.712 seconds
+[2026-06-09T08:01:54.846+0000] {processor.py:161} INFO - Started process (PID=10787) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:01:54.848+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:01:54.850+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:01:54.849+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:01:55.745+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:01:55.833+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:01:55.833+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:01:55.871+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:01:55.871+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:01:56.094+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 1.261 seconds
+[2026-06-09T08:02:26.273+0000] {processor.py:161} INFO - Started process (PID=10831) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:02:26.274+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:02:26.275+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:02:26.275+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:02:26.756+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:02:26.786+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:02:26.786+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:02:26.799+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:02:26.799+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:02:26.832+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.570 seconds
+[2026-06-09T08:02:57.009+0000] {processor.py:161} INFO - Started process (PID=10880) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:02:57.013+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:02:57.014+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:02:57.014+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:02:57.611+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:02:57.668+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:02:57.667+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:02:57.680+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:02:57.680+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:02:57.723+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.732 seconds
+[2026-06-09T08:03:28.038+0000] {processor.py:161} INFO - Started process (PID=10924) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:03:28.039+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:03:28.040+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:03:28.040+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:03:28.732+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:03:28.798+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:03:28.795+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:03:28.827+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:03:28.826+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:03:28.892+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.874 seconds
+[2026-06-09T08:03:59.976+0000] {processor.py:161} INFO - Started process (PID=10978) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:03:59.980+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:03:59.983+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:03:59.981+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:04:00.595+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:04:00.664+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:04:00.663+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:04:00.680+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:04:00.680+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:04:00.743+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.799 seconds
+[2026-06-09T08:04:31.440+0000] {processor.py:161} INFO - Started process (PID=11023) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:04:31.443+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:04:31.445+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:04:31.444+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:04:31.967+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:04:31.991+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:04:31.989+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:04:32.004+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:04:32.003+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:04:32.038+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.634 seconds
+[2026-06-09T08:05:02.575+0000] {processor.py:161} INFO - Started process (PID=11075) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:05:02.620+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:05:02.621+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:05:02.621+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:05:03.368+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:05:03.440+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:05:03.440+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:05:03.480+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:05:03.479+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:05:03.536+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.971 seconds
+[2026-06-09T08:05:34.315+0000] {processor.py:161} INFO - Started process (PID=11121) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:05:34.318+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:05:34.321+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:05:34.320+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:05:34.772+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:05:34.793+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:05:34.793+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:05:34.803+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:05:34.803+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:05:34.817+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.530 seconds
+[2026-06-09T08:06:05.003+0000] {processor.py:161} INFO - Started process (PID=11167) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:06:05.012+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:06:05.013+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:06:05.013+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:06:05.578+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:06:05.593+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:06:05.593+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:06:05.603+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:06:05.603+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:06:05.622+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.635 seconds
+[2026-06-09T08:06:36.219+0000] {processor.py:161} INFO - Started process (PID=11220) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:06:36.222+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:06:36.224+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:06:36.223+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:06:36.751+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:06:36.799+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:06:36.798+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:06:36.811+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:06:36.811+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:06:36.830+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.632 seconds
+[2026-06-09T08:07:07.003+0000] {processor.py:161} INFO - Started process (PID=11266) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:07:07.008+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:07:07.010+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:07:07.009+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:07:07.416+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:07:07.436+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:07:07.435+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:07:07.446+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:07:07.446+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:07:07.477+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.497 seconds
+[2026-06-09T08:07:37.562+0000] {processor.py:161} INFO - Started process (PID=11320) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:07:37.564+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:07:37.565+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:07:37.565+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:07:38.059+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:07:38.094+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:07:38.094+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:07:38.103+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:07:38.103+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:07:38.122+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.569 seconds
+[2026-06-09T08:08:08.803+0000] {processor.py:161} INFO - Started process (PID=11367) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:08:08.804+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:08:08.805+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:08:08.805+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:08:09.218+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:08:09.252+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:08:09.252+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:08:09.263+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:08:09.263+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:08:09.295+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.500 seconds
+[2026-06-09T08:08:39.383+0000] {processor.py:161} INFO - Started process (PID=11407) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:08:39.385+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:08:39.386+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:08:39.386+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:08:39.833+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:08:39.853+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:08:39.853+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:08:39.864+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:08:39.864+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:08:39.881+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.506 seconds
+[2026-06-09T08:09:09.953+0000] {processor.py:161} INFO - Started process (PID=11451) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:09:09.957+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:09:09.960+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:09:09.959+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:09:10.753+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:09:10.827+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:09:10.826+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:09:10.866+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:09:10.861+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:09:11.043+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 1.099 seconds
+[2026-06-09T08:09:41.850+0000] {processor.py:161} INFO - Started process (PID=11496) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:09:41.851+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:09:41.852+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:09:41.852+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:09:42.420+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:09:42.442+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:09:42.441+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:09:42.461+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:09:42.461+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:09:42.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.657 seconds
+[2026-06-09T08:10:12.724+0000] {processor.py:161} INFO - Started process (PID=11542) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:10:12.726+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:10:12.726+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:10:12.726+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:10:13.181+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:10:13.196+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:10:13.195+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:10:13.204+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:10:13.203+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:10:13.218+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.503 seconds
+[2026-06-09T08:10:43.619+0000] {processor.py:161} INFO - Started process (PID=11595) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:10:43.620+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:10:43.621+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:10:43.620+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:10:44.313+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:10:44.345+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:10:44.344+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:10:44.359+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:10:44.359+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:10:44.391+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.781 seconds
+[2026-06-09T08:11:14.768+0000] {processor.py:161} INFO - Started process (PID=11642) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:11:14.775+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:11:14.777+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:11:14.777+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:11:15.350+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:11:15.372+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:11:15.372+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:11:15.382+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:11:15.381+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:11:15.405+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.695 seconds
+[2026-06-09T08:11:45.685+0000] {processor.py:161} INFO - Started process (PID=11695) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:11:45.689+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:11:45.691+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:11:45.690+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:11:46.228+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:11:46.251+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:11:46.251+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:11:46.264+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:11:46.263+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:11:46.294+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.616 seconds
+[2026-06-09T08:12:16.621+0000] {processor.py:161} INFO - Started process (PID=11740) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:12:16.626+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:12:16.632+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:12:16.630+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:12:17.325+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:12:17.360+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:12:17.359+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:12:17.390+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:12:17.390+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:12:17.422+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.846 seconds
+[2026-06-09T08:12:47.727+0000] {processor.py:161} INFO - Started process (PID=11786) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:12:47.728+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:12:47.729+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:12:47.728+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:12:48.220+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:12:48.244+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:12:48.244+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:12:48.256+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:12:48.256+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:12:48.287+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.570 seconds
+[2026-06-09T08:13:18.805+0000] {processor.py:161} INFO - Started process (PID=11844) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:13:18.807+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:13:18.809+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:13:18.809+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:13:19.451+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:13:19.477+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:13:19.477+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:13:19.489+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:13:19.489+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:13:19.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.754 seconds
+[2026-06-09T08:13:49.752+0000] {processor.py:161} INFO - Started process (PID=11888) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:13:49.768+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:13:49.771+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:13:49.770+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:13:50.316+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:13:50.364+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:13:50.364+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:13:50.376+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:13:50.376+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:13:50.444+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.699 seconds
+[2026-06-09T08:14:20.755+0000] {processor.py:161} INFO - Started process (PID=11933) to work on /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:14:20.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/preprocess_data.py for tasks to queue
+[2026-06-09T08:14:20.757+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:14:20.757+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:14:21.350+0000] {processor.py:840} INFO - DAG(s) 'preprocess_loan_data' retrieved from /opt/airflow/dags/preprocess_data.py
+[2026-06-09T08:14:21.431+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:14:21.431+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-09T08:14:21.451+0000] {logging_mixin.py:188} INFO - [2026-06-09T08:14:21.451+0000] {dag.py:3954} INFO - Setting next_dagrun for preprocess_loan_data to None, run_after=None
+[2026-06-09T08:14:21.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/preprocess_data.py took 0.751 seconds

@@ -1,0 +1,27 @@
+[2026-06-09T07:56:31.964+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-09T07:56:31.998+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_check_dag.run_evidently_drift_check manual__2026-06-09T07:56:24.545448+00:00 [queued]>
+[2026-06-09T07:56:32.007+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_check_dag.run_evidently_drift_check manual__2026-06-09T07:56:24.545448+00:00 [queued]>
+[2026-06-09T07:56:32.008+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-06-09T07:56:32.022+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_evidently_drift_check> on 2026-06-09 07:56:24.545448+00:00
+[2026-06-09T07:56:32.038+0000] {standard_task_runner.py:63} INFO - Started process 10297 to run task
+[2026-06-09T07:56:32.042+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'drift_check_dag', 'run_evidently_drift_check', 'manual__2026-06-09T07:56:24.545448+00:00', '--job-id', '42', '--raw', '--subdir', 'DAGS_FOLDER/drift_check_dag.py', '--cfg-path', '/tmp/tmpxnpotdp8']
+[2026-06-09T07:56:32.045+0000] {standard_task_runner.py:91} INFO - Job 42: Subtask run_evidently_drift_check
+[2026-06-09T07:56:32.139+0000] {task_command.py:426} INFO - Running <TaskInstance: drift_check_dag.run_evidently_drift_check manual__2026-06-09T07:56:24.545448+00:00 [running]> on host b908eaffd07f
+[2026-06-09T07:56:32.386+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='drift_check_dag' AIRFLOW_CTX_TASK_ID='run_evidently_drift_check' AIRFLOW_CTX_EXECUTION_DATE='2026-06-09T07:56:24.545448+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-09T07:56:24.545448+00:00'
+[2026-06-09T07:56:32.387+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-09T07:56:32.410+0000] {logging_mixin.py:188} INFO - Connecting to Redis...
+[2026-06-09T07:56:33.088+0000] {logging_mixin.py:188} INFO - Loading reference data...
+[2026-06-09T07:56:37.891+0000] {logging_mixin.py:188} INFO - Reference data shape: (564914, 10)
+[2026-06-09T07:56:37.899+0000] {logging_mixin.py:188} INFO - Loading current data...
+[2026-06-09T07:56:37.902+0000] {logging_mixin.py:188} INFO - Current data shape: (12, 13)
+[2026-06-09T07:56:38.171+0000] {logging_mixin.py:188} INFO - Evaluating drift on 10 features: ['employment_status', 'loan_amount', 'marital_status', 'gender', 'credit_score', 'annual_income', 'target', 'loan_purpose', 'interest_rate', 'education_level']
+[2026-06-09T07:56:38.983+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.11/site-packages/numpy/lib/function_base.py:2897 RuntimeWarning: invalid value encountered in divide
+[2026-06-09T07:56:44.503+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.11/site-packages/numpy/lib/function_base.py:2897 RuntimeWarning: invalid value encountered in divide
+[2026-06-09T07:56:51.865+0000] {logging_mixin.py:188} INFO - Drift report saved successfully to /opt/***/data/drift_report.html
+[2026-06-09T07:56:51.923+0000] {logging_mixin.py:188} INFO - Updated last processed index to 45. Kept all items in 'prediction_log'.
+[2026-06-09T07:56:52.083+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-06-09T07:56:52.084+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-09T07:56:52.105+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_check_dag, task_id=run_evidently_drift_check, run_id=manual__2026-06-09T07:56:24.545448+00:00, execution_date=20260609T075624, start_date=20260609T075631, end_date=20260609T075652
+[2026-06-09T07:56:52.312+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-09T07:56:52.332+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-09T07:56:52.336+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
