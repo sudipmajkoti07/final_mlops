@@ -16,3 +16,12 @@
 [2026-06-09T07:31:16.936+0000] {logging_mixin.py:188} INFO - Current data shape: (15, 13)
 [2026-06-09T07:31:17.934+0000] {logging_mixin.py:188} INFO - Evaluating drift on 10 features: ['employment_status', 'loan_amount', 'marital_status', 'gender', 'credit_score', 'annual_income', 'target', 'loan_purpose', 'interest_rate', 'education_level']
 [2026-06-09T07:31:19.053+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.11/site-packages/numpy/lib/function_base.py:2897 RuntimeWarning: invalid value encountered in divide
+[2026-06-09T07:31:25.343+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.11/site-packages/numpy/lib/function_base.py:2897 RuntimeWarning: invalid value encountered in divide
+[2026-06-09T07:31:33.839+0000] {logging_mixin.py:188} INFO - Drift report saved successfully to /opt/***/data/drift_report.html
+[2026-06-09T07:31:33.849+0000] {logging_mixin.py:188} INFO - Updated last processed index to 15. Kept all items in 'prediction_log'.
+[2026-06-09T07:31:33.944+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-06-09T07:31:33.945+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-09T07:31:33.958+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=drift_check_dag, task_id=run_evidently_drift_check, run_id=manual__2026-06-09T07:30:24.611584+00:00, execution_date=20260609T073024, start_date=20260609T073029, end_date=20260609T073133
+[2026-06-09T07:31:34.081+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-09T07:31:34.125+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-09T07:31:34.134+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

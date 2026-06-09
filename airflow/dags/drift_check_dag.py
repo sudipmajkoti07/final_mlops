@@ -8,6 +8,7 @@ import json
 from io import StringIO
 from evidently.report import Report
 from evidently.metric_preset import DataDriftPreset, TargetDriftPreset
+from evidently import ColumnMapping
 
 default_args = {
     'owner': 'airflow',
@@ -74,9 +75,16 @@ def check_data_drift():
 
     print(f"Evaluating drift on {len(common_cols)} features: {common_cols}")
 
+    column_mapping = ColumnMapping()
+    if 'target' in common_cols:
+        column_mapping.target = 'target'
+        features = [c for c in common_cols if c != 'target']
+        column_mapping.numerical_features = ref_df_eval[features].select_dtypes(include=['number']).columns.tolist()
+        column_mapping.categorical_features = ref_df_eval[features].select_dtypes(exclude=['number']).columns.tolist()
+
     # 4. Generate Drift Report
     report = Report(metrics=[DataDriftPreset(), TargetDriftPreset()])
-    report.run(reference_data=ref_df_eval, current_data=curr_df_eval)
+    report.run(reference_data=ref_df_eval, current_data=curr_df_eval, column_mapping=column_mapping)
     
     # 5. Save Report
     report.save_html(REPORT_PATH)
